@@ -1,0 +1,52 @@
+# ── FastAPI server ─────────────────────────────────────────────────────────────
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9     # required for UploadFile / Form
+pydantic==2.8.2
+word2number==1.1.0            # Convert "five hundred" → 500 for TTS prompts
+# ── Audio processing ───────────────────────────────────────────────────────────
+librosa==0.10.2              # SNR check, feature extraction
+soundfile==0.12.1            # WAV read/write
+numpy==1.26.4; python_version < "3.13"
+numpy==2.1.3; python_version >= "3.13"
+
+# ── Voice authentication (Member 1) ───────────────────────────────────────────
+webrtcvad==2.0.10            # Voice activity detection
+
+# ── Speech-to-text (Member 3) ─────────────────────────────────────────────────
+openai-whisper @ git+https://github.com/openai/whisper.git@cba3768142a28276a90f14907e4900372c0c3ee0
+                             # 20231117 fails on Python 3.13 during metadata build
+                             # Pin to a known working upstream commit
+
+# ── TTS (Member 3) ────────────────────────────────────────────────────────────
+gTTS==2.5.1                  # Google TTS — supports all 9 Indian languages
+pyttsx3==2.90                # Offline TTS fallback for English
+
+# ── Blockchain (Member 2) ─────────────────────────────────────────────────────
+web3==6.20.1; platform_system != "Windows"
+                             # Windows install currently fails while compiling ckzg
+                             # and blockchain handler is not wired yet in this repo.
+
+# ── Encryption (Member 1 — privacy) ───────────────────────────────────────────
+cryptography==42.0.8         # AES-256-GCM voiceprint encryption
+
+# ── Noise suppression (Member 2) ──────────────────────────────────────────────
+pyrnnoise==0.4.3; platform_system == "Windows"
+                             # RNNoise backend with Windows wheels
+rnnoise-python; platform_system != "Windows"
+                             # RNNoise backend for non-Windows environments
+
+# ── ML anti-spoofing (Member 2 — Phase 5) ────────────────────────────────────
+torch==2.3.1; python_version < "3.13"     # LCNN + AASIST models
+torchaudio==2.3.1; python_version < "3.13"
+torch==2.11.0; python_version >= "3.13"
+torchaudio==2.11.0; python_version >= "3.13"
+python-speech-features==0.6  # LFCC feature extraction for LCNN
+speechbrain==0.5.14          # ECAPA-compatible release for this environment
+huggingface-hub==0.14.1      # pinned to avoid SpeechBrain 0.5.x import/runtime incompatibilities
+
+# ── Dev / testing ─────────────────────────────────────────────────────────────
+pytest==8.3.2
+httpx==0.27.2                # For FastAPI TestClient
+python-dotenv==1.0.1         # Load .env file
+PyJWT==2.8.0                 # JWT access tokens for /auth and /transaction/*

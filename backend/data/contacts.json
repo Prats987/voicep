@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Aman Kumar",
+    "upi_id": "aman.kumar@upi",
+    "phone": "9876543210",
+    "aliases": ["aman", "अमन", "अमन कुमार", "aman kumar"]
+  },
+  {
+    "name": "Priya Sharma",
+    "upi_id": "priya.s@upi",
+    "phone": "9123456780",
+    "aliases": ["priya", "priyanka", "प्रिया", "प्रिया शर्मा"]
+  },
+  {
+    "name": "Rahul Verma",
+    "upi_id": "rahul.v@paytm",
+    "phone": "9988776655",
+    "aliases": ["rahul", "राहुल", "राहुल वर्मा"]
+  },
+  {
+    "name": "Neha Singh",
+    "upi_id": "neha.singh@gpay",
+    "phone": "9871234560",
+    "aliases": ["neha", "नेहा", "नेहा सिंह"]
+  },
+  {
+    "name": "Vikram Patel",
+    "upi_id": "vikram.p@upi",
+    "phone": "9765432100",
+    "aliases": ["vikram", "vicky", "विक्रम", "विक्रम पटेल"]
+  },
+  {
+    "name": "Simran Kaur",
+    "upi_id": "simran.k@upi",
+    "phone": "9654321098",
+    "aliases": ["simran", "simmi", "सिमरन", "सिमरन कौर"]
+  },
+  {
+    "name": "Rohan Mehta",
+    "upi_id": "rohan.m@phonepe",
+    "phone": "9543210987",
+    "aliases": ["rohan", "रोहन", "रोहन मेहता"]
+  },
+  {
+    "name": "Aman Singh",
+    "upi_id": "aman.singh@upi",
+    "phone": "9432109876",
+    "aliases": ["aman singh", "अमन सिंह"]
+  }
+]

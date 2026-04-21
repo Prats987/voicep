@@ -1,0 +1,5 @@
+{
+  "name": "VoicePay",
+  "description": "A secure, voice-activated payment application using biometric vocal signatures and blockchain technology.",
+  "requestFramePermissions": ["microphone"]
+}

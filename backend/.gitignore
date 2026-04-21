@@ -1,0 +1,57 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment and local config
+.env
+.env.*
+!.env.example
+
+# Runtime/generated artifacts
+logs/
+temp_audio/
+enrolled_voices/
+*.log
+
+# Sensitive biometric artifacts
+enrolled_voices/.voice_embed.key
+**/*.enc
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data files with sensitive/runtime content
+data/consent_logs.json
+data/biometric_audit_logs.jsonl
+data/transactions.json
+
+# Key material
+*.key
+services/audio/
+
+# Build/packaging artifacts
+dist/
+build/
+*.egg-info/
+
+# Jupyter (if ever used for analysis)
+.ipynb_checkpoints/
+
+# uv / pip-tools lockfiles (if not committing these intentionally)
+uv.lock
